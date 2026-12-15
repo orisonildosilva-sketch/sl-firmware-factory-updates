@@ -1,0 +1,9 @@
+{
+  "application": "SL Firmware Factory",
+  "version": "0.3.0",
+  "channel": "dev",
+  "published": false,
+  "package_url": null,
+  "sha256": null,
+  "release_notes": "Canal de atualização criado. Aguardando publicação do primeiro pacote compilado."
+}

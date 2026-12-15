@@ -1,9 +1,9 @@
 {
   "application": "SL Firmware Factory",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "channel": "stable",
   "published": true,
-  "package_url": "https://github.com/orisonildosilva-sketch/sl-firmware-factory-updates/releases/download/v0.4.0/SL_Firmware_Factory_Setup_Windows.exe",
-  "sha256": "5b376a01b551e8738bab008d9ae7660d0efa3830d2412a4145453ef2269c899d",
-  "release_notes": "Atualização 0.4.0 do SL Firmware Factory."
+  "package_url": "https://github.com/orisonildosilva-sketch/sl-firmware-factory-updates/releases/download/v0.4.1/SL_Firmware_Factory_Setup_Windows.exe",
+  "sha256": "9dc7cfb4405780d942cd41ce141b974934dc11cc185e43e522e0def4656515d4",
+  "release_notes": "Atualização 0.4.1 do SL Firmware Factory."
 }
